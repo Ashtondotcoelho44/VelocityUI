@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fonts.css">
+    <title>Velocity</title>
+</head>
+
+<body>
+
+    <!-- ==========================================================Header Section====================================================================== -->
+
+    <header class="navbar">
+        <div class="header">
+            <div class="logo">
+                <img src="images/logo.png" alt="Velocity Logo">
+                <span>Velocity Sportswear</span>
+            </div>
+
+
+            <div class="header-right">
+                <nav class="nav-links">
+                    <ul>
+                        <li><a href="#">Start</a></li>
+                        <li><a href="#">Heritage</a></li>
+                        <li><a href="#">Our Athletes</a></li>
+                    </ul>
+                </nav>
+
+                <div class="nav-buttons">
+                    <button class="login-btn">Member Login</button>
+                    <button class="join-btn">Join Velocity</button>
+                </div>
+
+                <div class="hamburger" onclick="toggleSidebar()">
+                    ☰
+                </div>
+            </div>
+    </header>
+
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+        <a href="javascript:void(0)" class="closebtn" onclick="toggleSidebar()">×</a>
+        <a href="#">Start</a>
+        <a href="#">Heritage</a>
+        <a href="#">Our Athletes</a>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay" class="overlay" onclick="toggleSidebar()"></div>
+    </div>
+    </div>
+    </header>
+
+    <!-- =======================================================Section 1================================================================================================ -->
+
+    <section class="section1">
+        <div class="section1-wrapper">
+
+            <div class="sec1-lhs">
+                <picture>
+                    <source type="image/webp" media="(max-width:580px)" srcset="/images/section1-bg-mobile.png">
+                    <source type="image/webp" media="(max-width:1024px)" srcset="/images/section1-bg-ipad.png">
+                    <source type="image/webp" media="(max-width:1366px)" srcset="/images/section1-bg-desktop.png">
+                    <img src="images/section1-bg-desktop.png" width="100%" height="798px" alt="SME Loan Banner"
+                        class="responsive-banner" data-sf-ec-immutable="">
+                    <!-- height="705" width="1920" for the above desktop image -->
+                </picture>
+            </div>
+
+            <div class="section1-card">
+                <h3>Unlock Your Potential</h3>
+                <p>Explore Top Courses</p>
+                <div class="sec1-buttons">
+                    <button class="start-learning">Start Learning</button>
+                    <button class="learn-more">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================================Section 2 ==================================================================================== -->
+
+    <section class="section2">
+        <div class="section2-wrapper">
+            <div class="section2-card">
+                <h3>Start Shopping Green</h3>
+                <p>Make the eco-friendly choice today.</p>
+                <button class="sect2-button">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===========================================================================Section 3================================================================================= -->
+
+    <section class="section3">
+        <div class="section3-wrapper">
+            <div class="sec3-upper">
+                <h3>Progressive Data Analytics</h3>
+                <p>Uncover patterns and prompt action.</p>
+            </div>
+
+            <div class="line-wrapper">
+                <div class="line">
+                    <div class="line-lhs">
+                        <img src="/images/sec3-icon.png" alt="section3-icon">
+                    </div>
+
+                    <div class="line-rhs">
+                        <h2>Cloud-Based Solutions</h2>
+                        <p>Expand with adaptability and simplicity.</p>
+                    </div>
+                </div>
+
+                <div class="line">
+                    <div class="line-lhs">
+                        <img src="/images/sec3-icon.png" alt="section3-icon">
+                    </div>
+
+                    <div class="line-rhs">
+                        <h2>IoT Linkages</h2>
+                        <p>Your passage to a smarter tomorrow.</p>
+                    </div>
+                </div>
+
+                <div class="line">
+                    <div class="line-lhs">
+                        <img src="/images/sec3-icon.png" alt="section3-icon">
+                    </div>
+
+                    <div class="line-rhs">
+                        <h2>Blockchain Technology</h2>
+                        <p>Decentralizing for safety & trust.</p>
+                    </div>
+                </div>
+
+                <div class="line">
+                    <div class="line-lhs">
+                        <img src="/images/sec3-icon.png" alt="section3-icon">
+                    </div>
+
+                    <div class="line-rhs">
+                        <h2>Machine Learning</h2>
+                        <p>AI that enhances and adapts.</p>
+                    </div>
+                </div>
+
+                <div class="line">
+                    <div class="line-lhs">
+                        <img src="/images/sec3-icon.png" alt="section3-icon">
+                    </div>
+
+                    <div class="line-rhs">
+                        <h2>Augmented Reality</h2>
+                        <p>Immersive scenarios altering reality.</p>
+                    </div>
+                </div>
+
+                <div class="line">
+                    <div class="line-lhs">
+                        <img src="/images/sec3-icon.png" alt="section3-icon">
+                    </div>
+
+                    <div class="line-rhs">
+                        <h2>Data Framework</h2>
+                        <p>Develop on a platform of dependability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================================Section 4====================================================================== -->
+
+    <section class="section4">
+        <div class="section4-wrapper">
+            <div class="sec4-lhs">
+                <img src="images/sec4-device.png" alt="mobile-phone">
+            </div>
+
+            <div class="sec4-rhs">
+                <h3>Begin Your Expedition</h3>
+                <p>Keen to talk about your design aspirations? Let's engage and craft together.</p>
+
+                <div class="sec4-rhs-apps">
+                    <img src="images/App Store.png" alt="app store" class="app-store" width="167" height="56">
+                    <img src="images/Google Play.png" alt="google play store" class="play-store" width="189"
+                        height="56">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================================Section 5=============================================================================== -->
+
+    <section class="section5">
+        <div class="sec5-container">
+            <div class="sec5-upper">
+                <img src="images/sec5-refresh-icon.png" alt="refresh-icon">
+                <h3>Featured Collections</h3>
+                <p>Curated for champions.</p>
+            </div>
+
+            <div class="sec5-card-wrapper">
+                <div class="card">
+                    <img src="images/sec5-1.png" alt="1st-card" class="card-image">
+                    <h2>Pro Track Shoes</h2>
+                    <p>Engineered for optimal traction and speed.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/sec5-2.png" alt="1st-card" class="card-image">
+                    <h2>Endurance Wear</h2>
+                    <p>Withstand the rigors of intense training.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/sec5-3.png" alt="1st-card" class="card-image">
+                    <h2>Hydro Repel Tech</h2>
+                    <p>Stay dry with cutting-edge fabric technology.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/sec5-4.png" alt="1st-card" class="card-image">
+                    <h2>ErgoFit Apparel</h2>
+                    <p>Tailored for motion, comfort, and performance.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/sec5-5.png" alt="1st-card" class="card-image">
+                    <h2>Smart Sensors</h2>
+                    <p>Track your stats with integrated technology.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/sec5-6.png" alt="1st-card" class="card-image">
+                    <h2>Thermal Regulate</h2>
+                    <p>Maintain your core temp in any climate.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/sec5-7.png" alt="1st-card" class="card-image">
+                    <h2>Impact Protectors</h2>
+                    <p>Guard against injuries with strategic padding.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/sec5-8.png" alt="1st-card" class="card-image">
+                    <h2>Aero Dynamics</h2>
+                    <p>Maximize your speed with wind-resistant design.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/sec5-9.png" alt="1st-card" class="card-image">
+                    <h2>Flexi Stretch</h2>
+                    <p>Unrestricted movement for full agility.</p>
+                </div>
+
+            </div>
+    </section>
+
+    <!-- =======================================================================Section 6=================================================================================== -->
+
+    <section class="section 6">
+        <div class="sec6-wrapper">
+            <div class="sec6-lhs">
+                <img src="images/sec6-img.png" alt="man-with-computer" class="section6-image">
+            </div>
+
+            <div class="sec6-rhs">
+                <h3>Start Your Journey</h3>
+                <p>Find your skin's perfect match today.</p>
+                <button class="get-started">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================Section 7============================================================================================ -->
+
+    <section class="section7">
+        <div class="sec7-wrapper">
+            <div class="sec7-upper">
+                <h3>Knowledge Awaits You</h3>
+                <p>Select Your Learning Path</p>
+            </div>
+
+            <div class="sec7-card-wrapper">
+                <div class="sec7-card">
+                    <img src="images/sec7-1.png" alt="section7-card">
+                    <h2>Jane Doe</h2>
+                    <p>Science Educator</p>
+                </div>
+
+                <div class="sec7-card">
+                    <img src="images/sec7-2.png" alt="section7-card">
+                    <h2>John Smith</h2>
+                    <p>Mathematics Expert</p>
+                </div>
+
+                <div class="sec7-card">
+                    <img src="images/sec7-3.png" alt="section7-card">
+                    <h2>Emma Johnson</h2>
+                    <p>Literature Professor</p>
+                </div>
+
+                <div class="sec7-card">
+                    <img src="images/sec7-4.png" alt="section7-card">
+                    <h2>Michael Brown</h2>
+                    <p>History Scholar</p>
+                </div>
+
+                <div class="sec7-card">
+                    <img src="images/sec7-5.png" alt="section7-card">
+                    <h2>Olivia Davis</h2>
+                    <p>Coding Mentor</p>
+                </div>
+
+                <div class="sec7-card">
+                    <img src="images/sec7-6.png" alt="section7-card">
+                    <h2>William Garcia</h2>
+                    <p>Business Analyst</p>
+                </div>
+
+                <div class="sec7-card">
+                    <img src="images/sec7-7.png" alt="section7-card">
+                    <h2>Ava Martinez</h2>
+                    <p>Art Instructor</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- /* =================================================================================Section 8======================================================================== */ -->
+
+    <section class="section8">
+        <div class="section8-wrapper">
+            <div class="sec8-lhs">
+                <img src="images/grey-circle.png" alt="grey-circle">
+                <h3 class="before-h3">Bring Life Indoors</h3>
+                <h3 class="later-h3">Easy Plant Care Steps</h3>
+                <p class="before-para">Let's get growing together.</p>
+                <p class="after-para">Grow your green thumb.</p>
+                <button class="see-collection">See Our Collection</button>
+            </div>
+
+            <div class="sec8-rhs-card">
+                <div class="sec8-line">
+                    <img src="images/sec8-icon-1.png" alt="camera-icon">
+                    <h2 class="sec8-first-h2">Expert Advice</h2>
+                    <h2 class="sec8-last-h2">Choose Your Plant</h2>
+                    <p class="sec8-first-para">Tips from our botanists.</p>
+                    <p class="sec8-last-para">Select from favorites.</p>
+                </div>
+
+                <div class="sec8-line">
+                    <img src="images/sec8-icon-2.png" alt="tick-mark">
+                    <h2 class="sec8-first-h2">Eco-Friendly Pots</h2>
+                    <h2 class="sec8-last-h2">Set the Right Spot</h2>
+                    <p class="sec8-first-para">Sustainable and stylish.</p>
+                    <p class="sec8-last-para">Find the perfect place.</p>
+                </div>
+
+                <div class="sec8-line">
+                    <img src="images/sec8-icon-3.png" alt="cloud">
+                    <h2 class="sec8-first-h2">Community Events</h2>
+                    <h2 class="sec8-last-h2">Watering Schedule</h2>
+                    <p class="sec8-first-para">Join our green workshops.</p>
+                    <p class="sec8-last-para">Keep hydration balanced.</p>
+                </div>
+
+                <div class="sec8-line-new sec8-line">
+                    <h2 class="sec8-new-h2">Enjoy the Growth</h2>
+                    <p class="sec8-new-para">Watch your green thrive.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- /* =================================================================================Footer Section ===================================================================== */ -->
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <img src="images/heart-footer.png" alt="Heart Logo" class="footer-logo">
+                <h4>Velocity Sportswear</h4>
+                <p>Ahead of the Game</p>
+            </div>
+
+            <!-- Footer navigation -->
+            <div class="footer-nav">
+                <div class="footer-column">
+                    <h5>Velocity</h5>
+                    <ul class="common-ul">
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Join Our Team</a></li>
+                        <li><a href="#">Latest News</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h5>Technologies</h5>
+                    <ul class="common-ul">
+                        <li><a href="#">UltraSpeed Tech</a></li>
+                        <li><a href="#">Performance Gear</a></li>
+                        <li><a href="#">Media Centre</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h5>Connect</h5>
+                    <ul class="common-ul">
+                        <li><a href="#">@VelocityGear</a></li>
+                        <li><a href="#">@VelocityWear</a></li>
+                        <li><a href="#">Community Forum</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom section -->
+        <div class="footer-bottom">
+            <p>© Velocity Sportswear 2024</p>
+            <div class="footer-links">
+                <a href="#">Legal Terms</a>
+                <a href="#">User Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>

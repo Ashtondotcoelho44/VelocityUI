@@ -1,0 +1,108 @@
+@font-face {
+    font-family: 'Syne';
+    src: url('/fonts/Syne-Bold.eot');
+    src: url('/fonts/Syne-Bold.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/Syne-Bold.woff2') format('woff2'),
+        url('/fonts/Syne-Bold.woff') format('woff'),
+        url('/fonts/Syne-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Work-Sans-Semibold';
+    src: url('/fonts/WorkSans-SemiBold.eot');
+    src: url('/fonts/WorkSans-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/WorkSans-SemiBold.woff2') format('woff2'),
+        url('/fonts/WorkSans-SemiBold.woff') format('woff'),
+        url('/fonts/WorkSans-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Work-Sans-Regular';
+    src: url('/fonts/WorkSans-Regular.eot');
+    src: url('/fonts/WorkSans-Regular.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/WorkSans-Regular.woff2') format('woff2'),
+        url('/fonts/WorkSans-Regular.woff') format('woff'),
+        url('/fonts/WorkSans-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Work-Sans-Bold';
+    src: url('/fonts/WorkSans-Bold.eot');
+    src: url('/fonts/WorkSans-Bold.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/WorkSans-Bold.woff2') format('woff2'),
+        url('/fonts/WorkSans-Bold.woff') format('woff'),
+        url('/fonts/WorkSans-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter-18pt-Bold';
+    src: url('/fonts/Inter18pt-Bold.eot');
+    src: url('/fonts/Inter18pt-Bold.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/Inter18pt-Bold.woff2') format('woff2'),
+        url('/fonts/Inter18pt-Bold.woff') format('woff'),
+        url('/fonts/Inter18pt-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter-18pt-Regular';
+    src: url('/fonts/Inter18pt-Regular.eot');
+    src: url('/fonts/Inter18pt-Regular.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/Inter18pt-Regular.woff2') format('woff2'),
+        url('/fonts/Inter18pt-Regular.woff') format('woff'),
+        url('/fonts/Inter18pt-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter-18pt-Semibold';
+    src: url('/fonts/Inter18pt-SemiBold.eot');
+    src: url('/fonts/Inter18pt-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/Inter18pt-SemiBold.woff2') format('woff2'),
+        url('/fonts/Inter18pt-SemiBold.woff') format('woff'),
+        url('/fonts/Inter18pt-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DMSans-18pt-Regular';
+    src: url('/fonts/DMSans18pt-Regular.eot');
+    src: url('/fonts/DMSans18pt-Regular.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/DMSans18pt-Regular.woff2') format('woff2'),
+        url('/fonts/DMSans18pt-Regular.woff') format('woff'),
+        url('/fonts/DMSans18pt-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DMSans-18pt-Bold';
+    src: url('/fonts/DMSans18pt-Bold.eot');
+    src: url('/fonts/DMSans18pt-Bold.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/DMSans18pt-Bold.woff2') format('woff2'),
+        url('/fonts/DMSans18pt-Bold.woff') format('woff'),
+        url('/fonts/DMSans18pt-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
